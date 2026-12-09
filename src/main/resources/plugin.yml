@@ -1,0 +1,30 @@
+name: SkinDolabi
+version: '${version}'
+main: dev.felinora.skindolabi.SkinDolabi
+api-version: '1.21.11'
+author: realFelinora
+description: Menülü skin sistemi - önizleme mankeni, dolap, hazır skinler, crack sunucuda otomatik premium skin.
+commands:
+  skin:
+    description: Skin dolabını açar
+    usage: /skin [oyuncu|link|sifirla]
+    aliases: [skins, skindolabi]
+permissions:
+  skindolabi.kullan:
+    description: /skin komutu ve menü
+    default: true
+  skindolabi.ad:
+    description: Premium oyuncu adıyla skin alma
+    default: true
+  skindolabi.link:
+    description: Resim linkinden skin yükleme
+    default: true
+  skindolabi.dolap:
+    description: Dolabı kullanma (giyilen skinleri saklama)
+    default: true
+  skindolabi.bekleme.atla:
+    description: Bekleme süresine takılmaz
+    default: op
+  skindolabi.yonetici:
+    description: /skin ver, /skin yenile
+    default: op

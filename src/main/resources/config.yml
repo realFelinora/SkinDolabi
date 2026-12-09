@@ -1,0 +1,39 @@
+# SkinDolabi ayarları
+# Dil: tr veya en (plugins/SkinDolabi/diller/ içindeki dosyaları düzenleyebilirsin)
+dil: tr
+
+# Dolapta kaç skin saklanır (en fazla 18)
+dolap-boyutu: 18
+
+# İki skin araması arasında beklenecek saniye (MineSkin sınırı: dakikada 10 yükleme)
+bekleme-saniye: 8
+
+# "Skin Bul" butonuna basınca sohbete yazmak için kaç saniye beklenir
+istem-sure-saniye: 60
+
+# Giymeden önce karşında dönen önizleme mankeni (yalnızca sana görünür)
+onizleme:
+  acik: true
+  sure-saniye: 30
+
+# Skin değişince parçacık sarmalı + ses
+efektler: true
+
+# Crack (online-mode=false) sunucularda: oyuncunun adı premium bir hesaba aitse
+# o hesabın skini otomatik giyilir. Oyuncu kendi skinini seçerse o geçerli olur.
+otomatik-premium-skin: true
+
+# Menüdeki "Hazır Skinler" sayfası.
+# kaynak: premium oyuncu adı ya da 64x64 PNG skin linki
+# model (isteğe bağlı, sadece linkler için): ince / kalin
+# Liste boşsa buton gizlenir.
+hazir-skinler:
+  - {ad: "Notch", kaynak: "Notch"}
+  - {ad: "jeb_", kaynak: "jeb_"}
+  - {ad: "Dinnerbone", kaynak: "Dinnerbone"}
+  - {ad: "Dream", kaynak: "Dream"}
+  - {ad: "Technoblade", kaynak: "Technoblade"}
+  - {ad: "Grian", kaynak: "Grian"}
+  - {ad: "MumboJumbo", kaynak: "MumboJumbo"}
+  - {ad: "Ph1LzA", kaynak: "Ph1LzA"}
+  - {ad: "TommyInnit", kaynak: "TommyInnit"}
